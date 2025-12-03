@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+<style>
+    body {
+        background-color: black;
+        color: #F2AF29;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .container {
+        background-image: url(https://www.shutterstock.com/image-vector/tiger-stripes-seamless-pattern-design-260nw-2651848961.jpg);
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    ul {
+    list-style-type: none;
+    background-color: #F2AF29;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    color: black;
+    font-size: 57px;
+    text-align: center;
+}
+
+ul, li {
+    float: left;
+}
+a {
+    color: inherit;
+}
+</style>
+    <title>Club Infographic</title>
+</head>
+<body>
+     <div>
+    <ul>
+        <li><a><img src="https://www.ust.edu.ph/wp-content/uploads/2023/09/7dc67d16-3374-43f2-a9c5-27d73d139d86-1536x364.png" width="700px" height="145px"></a></li>
+        <li><a href="https://ginobenedictramos-17.github.io/kabilang-sw/" target="_blank">Grade Calculator</a></li>
+        <li><a href="#" target="_blank">Main Website</a></li>
+    </ul>    
+    </div>
+    <h1>University of Santo Tomas Club Infographic</h1>
+
+    <div class="container" id="output">
+        <h2><label>Select a club:</label></h2>
+       <select id="menu">
+        <option value="">Select a club</option>
+        <option value="Math_club" id="Math_club">Math Club</option>
+        <option value="Vball_varsity" id="Vball_varsity">Volleyball Varsity Team</option>
+        <option value="Com_arts" id="Com_arts">Communication Arts Club</option>
+        <option value="Soc_sci" id="Soc_sci">Social Science Club</option>
+        <option value="Dead_poets" id="Dead_poets">Dead Poets Society</option>
+        <option value="Dance_club" id="Dance_club">Dance Club</option>
+        </select>
+        <button type="button" py-click="show_info">Show Club Info</button>
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
