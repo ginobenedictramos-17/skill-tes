@@ -1,6 +1,6 @@
-from pyscript import display
-import js
-#linking the id of html to py enhanced and/or improved by ChatGPT or Copilot
+from pyscript import display, document
+
+#linking the id of html to py (button) enhanced and/or improved by ChatGPT or Copilot
 Math_club = {
     'Name' : 'Math Club',
     'Description' : 'We are a club that gives students the chance to show and further enhance their skills in Math through local and international competitions',
@@ -71,23 +71,23 @@ Clubs = {
     'Dance_club' : Dance_club
 }
 
-def show_info(*args):
-    menu = js.document.getElementById("menu")
-    selected_id = menu.value
+def show_info(event=None):
+    menu = document.querySelector("#menu").value
+    
 
-    if selected_id == "":
+    if menu == "":
         display("Please select a club", target='output')
         return
     
-    club = Clubs[selected_id]
+    club = Clubs[menu]
 
-    info = f"<div><p>{club["Name"]}</p></div>" \
-           f"<div> <p>{club["Description"]}</p></div>" \
-            f"<div><p> {club["Meeting Time"]}</p> </div>" \
-           f"<div> {club["Location"]} </div>" \
-            f"<div> {club["Club Moderator"]} </div>" \
-            f"<div> {str(club["Number of Members"])} </div>" \
-            f"<div> {club["Category"]} </div>"
+    info = f"{club["Name"]}, " \
+           f"{club["Description"]}, " \
+            f"{club["Meeting Time"]}, " \
+           f"{club["Location"]}, " \
+            f"{club["Club Moderator"]}, " \
+            f"{str(club["Number of Members"])}, " \
+            f"{club["Category"]}"
     
 
     display(info, target='output')
